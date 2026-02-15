@@ -4,7 +4,7 @@ from mcp.server.fastmcp import FastMCP
 
 from atsurae.config import get_config
 
-mcp = FastMCP("atsurae", description="AI-powered video editing via MCP")
+mcp = FastMCP("atsurae", instructions="AI-powered video editing via MCP")
 
 # Load config on import (validates environment)
 _config = get_config()
