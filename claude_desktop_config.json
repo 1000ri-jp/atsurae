@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "atsurae": {
+      "command": "python",
+      "args": ["-m", "atsurae"],
+      "env": {
+        "ATSURAE_API_URL": "https://api.atsurae.ai",
+        "ATSURAE_API_KEY": "your-api-key-here"
+      }
+    }
+  }
+}
