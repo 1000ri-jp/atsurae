@@ -31,12 +31,16 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Testing
+# Testing / Linting
 .pytest_cache/
 .coverage
 htmlcov/
 .mypy_cache/
+.ruff_cache/
 
 # Distribution
 *.tar.gz
 *.whl
+
+# Promotion drafts (not for public repo)
+promotion/
