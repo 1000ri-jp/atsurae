@@ -7,6 +7,7 @@ MCP Server for AI-powered video editing. Let Claude, GPT, or any AI agent edit v
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![MCP Compatible](https://img.shields.io/badge/MCP-compatible-green.svg)](https://modelcontextprotocol.io)
+[![MCPAmpel](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/1000ri-jp/atsurae.json)](https://mcpampel.com/repo/1000ri-jp/atsurae)
 
 ---
 
