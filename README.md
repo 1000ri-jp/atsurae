@@ -10,6 +10,10 @@ MCP Server for AI-powered video editing. Let Claude, GPT, or any AI agent edit v
 
 ---
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/1000ri-jp-atsurae).
+
 ## Quick Start
 
 ```bash
